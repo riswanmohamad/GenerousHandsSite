@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <!-- Generous Hands Logo - Two hands forming a heart/support symbol -->
+  <defs>
+    <linearGradient id="blueGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#5dade2;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#3498db;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Left hand -->
+  <path d="M20 50 Q15 45, 15 40 Q15 35, 18 32 Q20 30, 23 30 Q25 30, 27 32 L30 38 L32 35 Q34 32, 37 32 Q40 32, 42 35 L45 42 L47 38 Q49 35, 52 35 Q55 35, 57 38 L60 48 Q62 53, 60 58 L55 70 Q53 75, 48 78 L42 80 Q38 82, 35 80 L25 72 Q22 68, 20 63 Z" 
+        fill="url(#blueGradient)" stroke="#2874a6" stroke-width="1"/>
+  
+  <!-- Right hand -->
+  <path d="M80 50 Q85 45, 85 40 Q85 35, 82 32 Q80 30, 77 32 Q75 30, 73 32 L70 38 L68 35 Q66 32, 63 32 Q60 32, 58 35 L55 42 L53 38 Q51 35, 48 35 Q45 35, 43 38 L40 48 Q38 53, 40 58 L45 70 Q47 75, 52 78 L58 80 Q62 82, 65 80 L75 72 Q78 68, 80 63 Z" 
+        fill="url(#blueGradient)" stroke="#2874a6" stroke-width="1"/>
+  
+  <!-- Heart shape in the middle -->
+  <path d="M50 45 Q45 42, 42 45 Q40 48, 42 52 L50 62 L58 52 Q60 48, 58 45 Q55 42, 50 45 Z" 
+        fill="#ffffff" opacity="0.9"/>
+  
+  <!-- Small book icon at bottom representing education -->
+  <rect x="43" y="68" width="14" height="10" fill="#ffffff" opacity="0.8" rx="1"/>
+  <line x1="50" y1="68" x2="50" y2="78" stroke="#3498db" stroke-width="1"/>
+</svg>
